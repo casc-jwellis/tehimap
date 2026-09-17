@@ -1,0 +1,2 @@
+# tehimap
+pure php imap
